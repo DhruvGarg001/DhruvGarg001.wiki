@@ -15,3 +15,5 @@ As a dedicated science student, I'm driven by curiosity and a desire to deepen m
 
 This wiki is here to provide you with detailed documentation on my projects, insights into any challenges, and opportunities for collaboration. Feel free to explore and engage with the content, and don't hesitate to reach out with questions or ideas!
 
+Feel free to report issues to me [here](https://github.com/DhruvGarg001/DhruvGarg001/issues)
+
