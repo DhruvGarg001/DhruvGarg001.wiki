@@ -52,8 +52,4 @@ This project was created by **Dhruv Garg** in 2022 as part of my portfolio to sh
 Feel free to reach out if you have any questions or would like to discuss my work further:
 
 - **Email**: dhruvgarg2025@gmail.com
-- **LinkedIn**: [Your LinkedIn Profile](link-to-your-linkedin)
 
----
-
-*Thank you for visiting Argus Unbelievable! Stay tuned for more updates as the site continues to grow and evolve.*
