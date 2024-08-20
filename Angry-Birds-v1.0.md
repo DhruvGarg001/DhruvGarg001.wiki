@@ -8,8 +8,8 @@
 
 **Angry Birds - Basic Edition** is a simple yet fun take on the popular Angry Birds game. Players must use their mouse to launch a bird from a sling to hit targets. The game focuses on quick reflexes and accurate aim. This game is a mere duplicate
 
-## How to Play
-
+## Gameplat
+- Open [link](https://angrybirdsbydhruv.netlify.app/)
 - **Objective:** Launch birds to hit targets as accurately as possible.
 - **Controls:**
   - **Mouse Drag:** Click and drag the bird on the sling to set your aim and release quickly to launch.
