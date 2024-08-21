@@ -12,8 +12,6 @@
 
 - **Classic Gameplay**: Faithfully replicates the experience of the original Google Chrome offline T-Rex game.
 - **Simple Controls**: Just use the space bar to jump.
-- **Responsive Design**: The game adapts to different screen sizes, providing an enjoyable experience on both desktop and mobile.
-
 
 ## 💻 Technologies Used
 
